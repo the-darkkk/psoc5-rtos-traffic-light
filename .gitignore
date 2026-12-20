@@ -1,0 +1,32 @@
+# PSoC Creator build output
+CortexM3/
+codegentemp/
+Generated_Source/
+Export/
+*.log
+*.rpt
+*.cyfit
+*.cycdx
+*.svd
+*_timing.html
+*.hex
+*.elf
+*.map
+
+# Per-user IDE settings (contain usernames / local paths)
+*.cyprj.*
+*.cywrk.*
+
+# FreeRTOS: keep only the port actually used (GCC ARM_CM3 + heap_4)
+FreeRTOS/portable/*
+!FreeRTOS/portable/GCC/
+FreeRTOS/portable/GCC/*
+!FreeRTOS/portable/GCC/ARM_CM3/
+!FreeRTOS/portable/MemMang/
+FreeRTOS/portable/MemMang/*
+!FreeRTOS/portable/MemMang/heap_4.c
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
