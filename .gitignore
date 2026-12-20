@@ -18,13 +18,13 @@ Export/
 *.cywrk.*
 
 # FreeRTOS: keep only the port actually used (GCC ARM_CM3 + heap_4)
-FreeRTOS/portable/*
-!FreeRTOS/portable/GCC/
-FreeRTOS/portable/GCC/*
-!FreeRTOS/portable/GCC/ARM_CM3/
-!FreeRTOS/portable/MemMang/
-FreeRTOS/portable/MemMang/*
-!FreeRTOS/portable/MemMang/heap_4.c
+RTOS_TrafficLight.cydsn/FreeRTOS/portable/*
+!RTOS_TrafficLight.cydsn/FreeRTOS/portable/GCC/
+RTOS_TrafficLight.cydsn/FreeRTOS/portable/GCC/*
+!RTOS_TrafficLight.cydsn/FreeRTOS/portable/GCC/ARM_CM3/
+!RTOS_TrafficLight.cydsn/FreeRTOS/portable/MemMang/
+RTOS_TrafficLight.cydsn/FreeRTOS/portable/MemMang/*
+!RTOS_TrafficLight.cydsn/FreeRTOS/portable/MemMang/heap_4.c
 
 # OS junk
 Thumbs.db
